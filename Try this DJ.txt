@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DJ T | Wedding Booking</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f7f7f7;
+    color:#333;
+}
+
+.hero{
+    background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url("YOUR-IMAGE.jpg") center/cover;
+    height:55vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+.hero p{
+    font-size:1.2rem;
+}
+
+.container{
+    max-width:800px;
+    margin:auto;
+    padding:50px 25px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    padding:40px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+h2{
+    margin-bottom:20px;
+    text-align:center;
+}
+
+.features{
+    list-style:none;
+    margin:30px 0;
+}
+
+.features li{
+    padding:12px 0;
+    border-bottom:1px solid #eee;
+    font-size:18px;
+}
+
+.price{
+    text-align:center;
+    font-size:3rem;
+    font-weight:700;
+    margin:30px 0;
+    color:#111;
+}
+
+.btn{
+    display:block;
+    width:100%;
+    text-align:center;
+    padding:18px;
+    background:#111;
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+    font-size:20px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#444;
+}
+
+.footer{
+    text-align:center;
+    margin-top:40px;
+    color:#777;
+    font-size:14px;
+}
+
+@media(max-width:700px){
+
+.hero h1{
+font-size:2.2rem;
+}
+
+.hero{
+height:40vh;
+}
+
+.price{
+font-size:2.5rem;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<section class="hero">
+<div>
+<h1>DJ T</h1>
+<p>Making Your Wedding Unforgettable</p>
+</div>
+</section>
+
+<div class="container">
+
+<div class="card">
+
+<h2>Wedding DJ & MC Package</h2>
+
+<p style="text-align:center;font-size:18px;">
+Thank you so much for considering me to be part of your wedding day! I'd be honored to help create an incredible experience for you and your guests.
+</p>
+
+<ul class="features">
+
+<li>🎧 Professional DJ & MC Services</li>
+
+<li>🎤 Wireless Microphone & Stand</li>
+
+<li>🔊 Premium Sound System</li>
+
+<li>💡 Dance Floor Lighting</li>
+
+<li>📅 Pre-Wedding Planning Consultation</li>
+
+<li>📢 Reception Announcements</li>
+
+<li>🤝 Coordination with Photographer, Caterer & Planner</li>
+
+<li>⏰ Additional Hours Available</li>
+
+</ul>
+
+<div class="price">
+$1,200
+</div>
+
+<a class="btn" href="https://YOUR-PAYMENT-LINK.com">
+Reserve Your Date
+</a>
+
+<div class="footer">
+
+Questions?
+
+<br><br>
+
+<strong>Bradley "DJ T"</strong>
+
+<br>
+
+Phone: (509) XXX-XXXX
+
+<br>
+
+Email: your@email.com
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+
+</html>
